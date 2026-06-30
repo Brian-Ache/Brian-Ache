@@ -105,15 +105,7 @@ Me interesa participar en proyectos donde pueda aportar tanto en el desarrollo b
 
 ---
 
-# 📊 Estadísticas
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark"/>
-
-</p>
 
 ---
 
