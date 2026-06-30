@@ -119,16 +119,12 @@ Me interesa participar en proyectos donde pueda aportar tanto en el desarrollo b
 
 # 📫 Contacto
 
-💼 LinkedIn: https://linkedin.com/in/TU_USUARIO
+💼 LinkedIn: https://www.linkedin.com/in/brian-ache-57a880299/
 
-📧 Email: TU_EMAIL
-
-🌎 Portfolio Web (Próximamente)
+📧 Email: brianache99@gmail.com
 
 ---
 
 <div align="center">
-
-### 💡 "La mejor manera de aprender es construyendo."
 
 </div>
